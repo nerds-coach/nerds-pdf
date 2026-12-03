@@ -1,0 +1,9 @@
+total 590932
+-rw-r--r-- 1 runner runner       413 Dec  3 10:05 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 206517935 Dec  3 10:05 pdfcraft-0.23.2-macos-universal.dmg
+-rw-r--r-- 1 runner runner 165554582 Dec  3 10:05 pdfcraft-0.23.2-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner 129503232 Dec  3 10:05 pdfcraft-0.23.2-windows-x64.msi
+-rw-r--r-- 1 runner runner 103529213 Dec  3 10:05 pdfcraft-cli-0.23.2-macos-universal.zip
+3881 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-pdf/releases/tag/untagged-85697981fbba1f18057f
+https://github.com/nerds-coach/nerds-pdf/releases/tag/v0.23.2
