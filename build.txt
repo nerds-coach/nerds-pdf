@@ -1,0 +1,256 @@
+NERDS PDF 0.23.2 for Windows x64 (x86_64-pc-windows-msvc)
+==> cargo build (x86_64-pc-windows-msvc)
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-drawingml`[0m
+  [1m[96m--> [0mCargo.toml:60:1
+   [1m[96m|[0m
+[1m[96m60[0m [1m[96m|[0m craft-drawingml = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c[1m[96m...[0m
+   [1m[96m|[0m [1m[93m^^^^^^^^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-drawingml`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-opc`[0m
+  [1m[96m--> [0mCargo.toml:61:1
+   [1m[96m|[0m
+[1m[96m61[0m [1m[96m|[0m craft-opc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+   [1m[96m|[0m [1m[93m^^^^^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-opc`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `fax`[0m
+   [1m[96m--> [0mCargo.toml:116:1
+    [1m[96m|[0m
+[1m[96m116[0m [1m[96m|[0m fax = "0.2.7"
+    [1m[96m|[0m [1m[93m^^^[0m
+    [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `fax`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `hayro-jbig2`[0m
+   [1m[96m--> [0mCargo.toml:119:1
+    [1m[96m|[0m
+[1m[96m119[0m [1m[96m|[0m hayro-jbig2 = "0.3"
+    [1m[96m|[0m [1m[93m^^^^^^^^^^^[0m
+    [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `hayro-jbig2`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `pdfcraft-prc`[0m
+   [1m[96m--> [0mCargo.toml:101:1
+    [1m[96m|[0m
+[1m[96m101[0m [1m[96m|[0m pdfcraft-prc = { package = "craft-prc", git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872e[1m[96m...[0m
+    [1m[96m|[0m [1m[93m^^^^^^^^^^^^[0m
+    [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `pdfcraft-prc`
+[1m[93mwarning[0m: workspace (manifest) generated 5 warnings
+[1m[92m    Updating[0m git repository `https://github.com/storytold/craft-libs`
+[1m[92m    Updating[0m crates.io index
+[1m[93mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `krilla v0.8.2 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m hayro-jbig2 v0.3.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m hayro-postscript v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m vello_common v0.0.8 (D:\a\nerds-pdf\nerds-pdf\vendor\vello_common)
+[1m[92m   Compiling[0m hayro-cmap v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m hayro-syntax v0.7.2 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m vello_cpu v0.0.8 (D:\a\nerds-pdf\nerds-pdf\vendor\vello_cpu)
+[1m[92m   Compiling[0m craft-stream-codecs v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m hayro-interpret v0.7.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-fonts-build v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m hayro v0.7.1 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-pdf v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-macros v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-tracked v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-codepage v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-atomic v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m linesweeper v0.5.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-contract v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m vectorcraft-pathops v0.18.0 (https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b87)
+[1m[92m   Compiling[0m craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-settings v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-font-catalog v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-win32 v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-docpath v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-platform v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-window v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-svg v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-quit v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-cos v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\cos)
+[1m[92m   Compiling[0m craft-cloud-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-fonts v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\fonts)
+[1m[92m   Compiling[0m pdfcraft-model v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\model)
+[1m[92m   Compiling[0m pdfcraft-content v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\content)
+[1m[92m   Compiling[0m pdfcraft-geom v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\geom)
+[1m[92m   Compiling[0m pdfcraft-annot v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\annot)
+[1m[92m   Compiling[0m craft-tiff v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-metadata v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-cms v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-dds v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-math v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-jpeg v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-widgets v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-image-codecs v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-wordmodel v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-panels v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-canvas v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-shell v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui-patterns v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-font-manager v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-font-store v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-zip v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-mime v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-opc v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-flow v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-filters v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\filters)
+[1m[92m   Compiling[0m craft-drawingml v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-xfa v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-cfb v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-text v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-offcrypto v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-print v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-xfa v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\xfa)
+[1m[92m   Compiling[0m pdfcraft-edit v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\edit)
+[1m[92m   Compiling[0m craft-html v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-color-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-forms v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\forms)
+[1m[92m   Compiling[0m craft-metafile v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-print v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\print)
+[1m[92m   Compiling[0m lopdf v0.45.0 (D:\a\nerds-pdf\nerds-pdf\vendor\lopdf)
+[1m[92m   Compiling[0m craft-rtf v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-pkcs7 v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-markdown v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-pages v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-docx v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-pptx v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-browse v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-control v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-xfdf v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-csv v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-update v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-xfdf v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\xfdf)
+[1m[92m   Compiling[0m pdfcraft-optimize v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\optimize)
+[1m[92m   Compiling[0m craft-automation v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-dialogs v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-sign v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\sign)
+[1m[92m   Compiling[0m pdfcraft-export v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\export)
+[1m[92m   Compiling[0m craft-review v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-ocr v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\ocr)
+[1m[92m   Compiling[0m pdfcraft-render v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\render)
+[1m[92m   Compiling[0m pdfcraft-js v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\js)
+[1m[92m   Compiling[0m pdfcraft-redact v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\redact)
+[1m[92m   Compiling[0m craft-imaging v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-draw v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-audit v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\audit)
+[1m[92m   Compiling[0m pdfcraft-create v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\create)
+[1m[92m   Compiling[0m craft-theme-store v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-menu v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-preflight v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\preflight)
+[1m[92m   Compiling[0m pdfcraft-measure v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\measure)
+[1m[92m   Compiling[0m pdfcraft-a11y v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\a11y)
+[1m[92m   Compiling[0m pdfcraft-organize v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\organize)
+[1m[92m   Compiling[0m pdfcraft-compare v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\compare)
+[1m[92m   Compiling[0m craft-web-host v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-engine v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\engine)
+[1m[92m   Compiling[0m pdfcraft-platform v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\platform)
+[1m[92m   Compiling[0m pdfcraft-ui-egui v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\ui-egui)
+[1m[92m   Compiling[0m craft-prc v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-prc-render v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\prc-render)
+[1m[92m   Compiling[0m pdfcraft-cli v0.23.2 (D:\a\nerds-pdf\nerds-pdf\apps\pdfcraft-cli)
+[1m[92m   Compiling[0m pdfcraft v0.23.2 (D:\a\nerds-pdf\nerds-pdf\apps\pdfcraft)
+[1m[92m   Compiling[0m craft-jsonrpc v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-mcp-server v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m edit-session v0.1.0-alpha.2 (D:\a\nerds-pdf\nerds-pdf\vendor\edit-session)
+[1m[92m   Compiling[0m pdfcraft-automation v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\automation)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 37m 59s
+ok pdfcraft.exe: x64, PE subsystem 2
+ok pdfcraft-cli.exe: x64, PE subsystem 3
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-pdf\nerds-pdf\target\windows-package\x64\pdfcraft.exe, D:\a\nerds-pdf\nerds-pdf\target\windows-package\x64\pdfcraft-cli.exe
+==> cargo xtask models
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-drawingml`[0m
+  [1m[96m--> [0mCargo.toml:60:1
+   [1m[96m|[0m
+[1m[96m60[0m [1m[96m|[0m craft-drawingml = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c[1m[96m...[0m
+   [1m[96m|[0m [1m[93m^^^^^^^^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-drawingml`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-opc`[0m
+  [1m[96m--> [0mCargo.toml:61:1
+   [1m[96m|[0m
+[1m[96m61[0m [1m[96m|[0m craft-opc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+   [1m[96m|[0m [1m[93m^^^^^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-opc`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `fax`[0m
+   [1m[96m--> [0mCargo.toml:116:1
+    [1m[96m|[0m
+[1m[96m116[0m [1m[96m|[0m fax = "0.2.7"
+    [1m[96m|[0m [1m[93m^^^[0m
+    [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `fax`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `hayro-jbig2`[0m
+   [1m[96m--> [0mCargo.toml:119:1
+    [1m[96m|[0m
+[1m[96m119[0m [1m[96m|[0m hayro-jbig2 = "0.3"
+    [1m[96m|[0m [1m[93m^^^^^^^^^^^[0m
+    [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `hayro-jbig2`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `pdfcraft-prc`[0m
+   [1m[96m--> [0mCargo.toml:101:1
+    [1m[96m|[0m
+[1m[96m101[0m [1m[96m|[0m pdfcraft-prc = { package = "craft-prc", git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872e[1m[96m...[0m
+    [1m[96m|[0m [1m[93m^^^^^^^^^^^^[0m
+    [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `pdfcraft-prc`
+[1m[93mwarning[0m: workspace (manifest) generated 5 warnings
+[1m[93mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `krilla v0.8.2 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m hayro-jbig2 v0.3.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-tiff v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-dds v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-jpeg v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-stream-codecs v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-pdf v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m craft-metadata v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m lopdf v0.45.0 (D:\a\nerds-pdf\nerds-pdf\vendor\lopdf)
+[1m[92m   Compiling[0m craft-image-codecs v0.1.0 (https://github.com/storytold/craft-libs?rev=9888a585552d872ec94734daf064f96a0a25c41e#9888a585)
+[1m[92m   Compiling[0m pdfcraft-cos v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\cos)
+[1m[92m   Compiling[0m pdfcraft-oracle v0.23.2 (D:\a\nerds-pdf\nerds-pdf\crates\oracle)
+[1m[92m   Compiling[0m xtask v0.1.0 (D:\a\nerds-pdf\nerds-pdf\xtask)
+[1m[92m    Finished[0m `dev` profile [optimized + debuginfo] target(s) in 1m 59s
+[1m[92m     Running[0m `target\debug\xtask.exe models 'D:\a\nerds-pdf\nerds-pdf\target\windows-package\x64\models'`
+assets: fetching file:///D:/a/_temp/official/x/pdfcraft-0.23.2-windows-x64-portable/models/text-detection.onnx
+assets: fetching file:///D:/a/_temp/official/x/pdfcraft-0.23.2-windows-x64-portable/models/text-detection.onnx.LICENCE.txt
+assets: fetching file:///D:/a/_temp/official/x/pdfcraft-0.23.2-windows-x64-portable/models/text-recognition.onnx
+assets: fetching file:///D:/a/_temp/official/x/pdfcraft-0.23.2-windows-x64-portable/models/text-recognition.onnx.LICENCE.txt
+models: D:\a\nerds-pdf\nerds-pdf\target\windows-package\x64\models\text-detection.onnx
+models: D:\a\nerds-pdf\nerds-pdf\target\windows-package\x64\models\text-recognition.onnx
+==> wix build
+==> test-msi
+PASS PdfCraft: 24 scope cases, folder preservation, action sequencing and registry contract. No installation performed.
+ok MSI: dual-scope guards, publisher, persistent progress text, Start Menu shortcut, optional desktop shortcut and PDF (Edit, Combine files) and image context menus (on for a first install, kept on update only while present; checkboxes for the first two), install folder (welcome row and browse dialog), icon/key path, full-UI success/cancel/error and Finish controls, files-in-use dialog, OCR models
+PASS PdfCraft: 24 scope cases, folder preservation, action sequencing and registry contract. No installation performed.
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-pdf\nerds-pdf\dist\release\pdfcraft-0.23.2-windows-x64.msi
+==> pdfcraft-cli --version
+pdfcraft-cli 0.23.2
+Discord: https://discord.gg/artcraft  (help and feedback)
+Web:     https://getartcraft.com/apps/pdfcraft
+Source:  https://github.com/storytold/pdfcraft
+
+[32;1mName                                    [0m[32;1m    Length[0m
+[32;1m----                                    [0m [32;1m   ------[0m
+pdfcraft-0.23.2-windows-x64.msi          129503232
+pdfcraft-0.23.2-windows-x64-portable.zip 165554582
+
